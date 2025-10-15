@@ -1,0 +1,11 @@
+# DEPLOYMENT COMMANDS - Copy and paste these one by one
+
+# 1. Add your GitHub repository (replace YOUR_USERNAME)
+git remote add origin https://github.com/YOUR_USERNAME/apptool.git
+
+# 2. Push to GitHub
+git branch -M main
+git push -u origin main
+
+# 3. Your code is now on GitHub!
+# 4. Go to vercel.com and import your repository
